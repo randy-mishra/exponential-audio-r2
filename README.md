@@ -62,3 +62,4 @@ Learn the tail damping control first. Set it before you touch decay or size, bec
 Exponential Audio R2 is a trademark of its respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Plugin behavior and available controls may differ between versions and builds.
 
 <!-- m:0a23fba99d -->
+
